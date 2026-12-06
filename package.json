@@ -1,0 +1,28 @@
+{
+  "name": "azure-devops-qa-pipeline",
+  "version": "1.0.0",
+  "description": "Cross-platform QA automation project using TypeScript, Playwright, and Azure DevOps Pipelines.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "azure-devops",
+    "playwright",
+    "typescript",
+    "qa-automation",
+    "ci-cd",
+    "cross-platform-testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
